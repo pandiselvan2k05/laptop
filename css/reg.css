@@ -1,0 +1,134 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('../image/back.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+form input{
+    color: aliceblue;
+}
+.reg{
+    max-width: 650px;
+    padding: 28px;
+    margin: 0 28px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: transparent;
+    backdrop-filter: blur(50px);
+    box-shadow: 0 15px 20px rgba(0, 0, 0,.6);
+}
+h2{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    color: aliceblue;
+    padding-bottom: 8px;
+    border-bottom: 1px solid silver;
+}
+.con{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 0;
+
+}
+
+.input{                    
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    padding-bottom: 15px;
+
+}
+
+.input:nth-child(2n){
+    justify-content: center;
+}
+.input label,.gender{
+    width: 95%;
+    
+    color: aliceblue;
+    font-weight: bold;
+    margin: 5px 0;
+}
+.gender{
+    font-size: 16px;
+}
+.input input{
+    height: 60%;
+    width: 95%;
+    padding: 0 10px;
+    background-color: transparent;
+    border-width: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    color: antiquewhite;
+}
+.input input:is(:focus,:valid){
+    box-shadow: 0 3px 6px rgba(0,0,0,.2);
+}
+.gen label{
+    padding: 0 20px 0 5px;
+}
+.gen{
+    color: gainsboro;
+
+}
+.gen label,.gen input{
+    cursor: pointer;
+}
+.but{
+    margin:15px 0;
+}
+.but button{
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    display: block;
+    font-size: 20px;
+    color: aliceblue;
+    border: none;
+    border-radius: 5px;
+    background:transparent;
+    cursor: pointer;
+    transition: .3s;
+
+}
+.but button:hover{
+    background: linear-gradient(to right,#ff69be,#00ffff);
+}
+@media(max-width:600px){
+    .reg{
+        min-width: 280px;
+    }
+    .con{
+        max-height: 380px;
+        overflow: auto;
+    }
+    .input{
+        margin-bottom: 12px;
+        width: 100%;
+    }
+    .input:nth-child(2h){
+        justify-content: space-between;
+    }
+    .gender{
+        display: flex;
+        justify-content: space-between;
+        width: 60%;
+
+    }
+    .con::-webkit-scrollbar{
+        width: 0;
+    }
+}

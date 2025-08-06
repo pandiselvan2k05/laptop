@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    background: #C33764;
+    background: -webkit-linear-gradient(to right, #1D2671, #C33764);
+    background: linear-gradient(to right, #1D2671, #C33764);
+}
+
+h2 {
+    color: #0044cc;
+}
+
+/* Search & Filter */
+form {
+    margin: 20px auto;
+    text-align: center;
+}
+
+input[type="text"], select {
+    padding: 8px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    background: #0044cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0033aa;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #0044cc;
+    color: white;
+}
+
+td select, td button {
+    padding: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+td button {
+    background: green;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-left: 5px;
+}
+
+td button:hover {
+    background: darkgreen;
+}

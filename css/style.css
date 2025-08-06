@@ -1,0 +1,121 @@
+/* Resetting some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #C33764;
+    background: -webkit-linear-gradient(to right, #1D2671, #C33764);
+    background: linear-gradient(to right, #1D2671, #C33764);
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 2rem;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 5px 10px;
+}
+
+.nav-links a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    background: url('../image/12thGen_1400x800._SX828_QL85_FMpng_.png') no-repeat center center;
+    background-size: cover;
+    padding: 5rem 2rem;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color:yellow;
+    font: border 3px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Featured Products Section */
+.featured-products {
+    background:#fff;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+.featured-product {
+    
+    background:url('../image/Intel_i3_1400x800._CB542328625_.gif') no-repeat;
+    background-size: cover;
+    background: #ccc;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+.featured-products h2 {
+    font-size: 32px;
+    margin-bottom: 2rem;
+}
+.search-container {
+    display: flex;
+    align-items: center;
+}
+
+.search-input {
+    padding: 8px;
+    margin-right: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+.search-btn {
+    padding: 8px 15px;
+    background-color: #ff7f50;
+    color: white;
+    border: none;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    text-decoration: none;
+    background-color: #e67e4e;
+}
